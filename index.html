@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+</head>
+<body>
+    <main class="main">
+        <!-- icon -->
+        <div class="icon">
+            <i class="fa-solid fa-shield-halved"></i>
+        </div> 
+
+        <!-- Title -->
+        <div class="title">
+            <h1>Password Strength</h1>
+            <p>Create a strong password to keep your account secure.</p>
+        </div> 
+
+        <div class="inpBox">
+            <input type="password" id="passInp" placeholder="Enter your password">
+            <i class="fa-solid fa-eye"></i>
+        </div>
+
+        <div class="checker">
+            <div class="meter">
+                <div class="bar"></div>
+            </div>
+            <div class="strStatus">
+                <span class="strText">Password Strength</span>
+                <span class="score">0%</span>
+            </div>
+        </div>
+
+        <div class="chkStr">
+            <div class="lowerChar">
+                <i class="fa-solid fa-check"></i>
+                <p>One lowercase letter (a-z)</p>
+            </div>
+
+            <div class="upperChar">
+                <i class="fa-solid fa-check"></i>
+                <p>One uppercase letter (A-Z)</p>
+            </div>
+
+            <div class="numChar">
+                <i class="fa-solid fa-check"></i>
+                <p>One number (0-9)</p>
+            </div>
+
+            <div class="maxChar">
+                <i class="fa-solid fa-check"></i>
+                <p>At least 12 characters</p>
+            </div>
+
+            <div class="symbelChar">
+                <i class="fa-solid fa-check"></i>
+                <p>One special character (!@#$%)</p>
+            </div>
+        </div>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
